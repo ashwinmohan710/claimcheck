@@ -1,0 +1,73 @@
+{
+ "dev_claims": 300,
+ "answerable": 188,
+ "retrieval": [
+  {
+   "mode": "keywords",
+   "top1": 0.718,
+   "top3": 0.835,
+   "top10": 0.941
+  },
+  {
+   "mode": "meaning",
+   "top1": 0.628,
+   "top3": 0.824,
+   "top10": 0.92
+  },
+  {
+   "mode": "both",
+   "top1": 0.686,
+   "top3": 0.888,
+   "top10": 0.952
+  }
+ ],
+ "verdict_right": 170,
+ "verdict_guess_most_common": 124,
+ "confusion": [
+  {
+   "truth": "CONTRADICT",
+   "called": "CONTRADICT",
+   "count": 28
+  },
+  {
+   "truth": "CONTRADICT",
+   "called": "NOINFO",
+   "count": 30
+  },
+  {
+   "truth": "CONTRADICT",
+   "called": "SUPPORT",
+   "count": 6
+  },
+  {
+   "truth": "NOINFO",
+   "called": "CONTRADICT",
+   "count": 22
+  },
+  {
+   "truth": "NOINFO",
+   "called": "NOINFO",
+   "count": 83
+  },
+  {
+   "truth": "NOINFO",
+   "called": "SUPPORT",
+   "count": 7
+  },
+  {
+   "truth": "SUPPORT",
+   "called": "CONTRADICT",
+   "count": 14
+  },
+  {
+   "truth": "SUPPORT",
+   "called": "NOINFO",
+   "count": 51
+  },
+  {
+   "truth": "SUPPORT",
+   "called": "SUPPORT",
+   "count": 59
+  }
+ ]
+}
